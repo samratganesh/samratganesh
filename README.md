@@ -1,5 +1,8 @@
 # Hey, I'm Ganesh Maurya 👋
 
+## AI Jobs Expert
+[AI Jobs Expert](https://aijobsexpert.com) - 1,986 curated expert AI training roles across 9 platforms
+
 🎓 Final-year B.Tech Computer Engineering @ SRIT Jabalpur (2026)  
 💻 Full Stack Developer | JavaScript · Node.js · MySQL · REST APIs  
 🤖 Built AI-powered tools using Claude API  
